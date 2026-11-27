@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nola Academy</title>
+    <link rel="icon" href="img/icon-nola-academy.png" type="image/png">
+    <link rel="stylesheet" href="eventos_rocio_garcia.css">
+</head>
+<body>
+
+    <header>
+        <div class="cabecera">
+            <a href="#inicio">
+                <img 
+                    src="img/logo_nola-academy.png" 
+                    alt="Logo de Nola Academy"
+                    width="150"
+                >
+            </a>
+
+            <nav id="menu" class="menu" aria-label="Navegación principal">
+                <a href="#certificado">IFCD0110</a>
+                <a href="#modulos">Módulos</a>
+                <a href="#documentacion">Documentación</a>
+                <a href="#encuentranos">Encuéntranos</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main >
+
+        <!-------------Imagen Portada------------->
+        <section class="portada" id="inicio">
+                <img src="img/portada-nola-academy.png" alt="Portada de Nola Academy">
+        </section>
+
+        <!--------------Contenido Principal---------------->
+        <div class="principal">
+
+            <section class="titulo">
+                <h1> IFCD0110: Confección y publicación de páginas web.</h1>
+            </section>
+
+            <section class="contenedor" id="certificado">
+                <h2>¿Qué es el certificado IFCD0110?</h2>
+                <p>Es un certificado de profesionalidad de la familia de Informática y Comunicaciones.
+                    Prepara para diseñar, programar y publicar páginas web: desde la estructura con HTML 
+                    hasta el diseño con CSS, la interactividad con JavaScript y la puesta en línea del sitio.</p>
+                <button class="imprimir" onclick="imprimir()">Imprimir ficha</button>
+            </section>
+
+            <section class="contenedor" id="modulos">
+                <h2>Módulos del certificado</h2>
+                <div class="grid">
+                    <div>MF0950_2: Construcción de páginas web. (210 horas).</div>
+                    <div>MF0951_2: Integración de componentes software en páginas web. (180 horas).</div>
+                    <div>MF0952_2: Publicación de páginas web. (90 horas).</div>
+                    <div class="cuarto">MP0278: Módulo de prácticas profesionales no laborales de Confección y Publicación de Páginas Web (80 horas).</div>
+                </div>
+                <p id="infoModulo">Haz clic en un módulo para ver su información.</p>
+            </section>
+
+            <section class="contenedor" id="documentacion">
+                <h2>Documentación oficial</h2>
+                <p>Descarga la documentación ofical de certificado de profesionalidad, en PDF</p>
+                <div class="descargas">
+                    <a class="boton" href="docs/ficha-IFCD0110.pdf" download>
+                        Ficha del certificado IFCD0110 (PDF)
+                    </a>
+                    <a class="boton" href="docs/mercado_trabajo.pdf" download>
+                        Información de marcado de trabajo (PDF)
+                    </a>
+                </div>
+            </section>
+
+            <section class="contenedor" id="encuentranos">
+                <h2>Encuéntranos</h2>
+                <!-- Mapa -->
+                <div class="ubicacion">
+                    <div class="mapa">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d48581.93797926095!2d-3.7739677180789766!3d40.44492217871562!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4229253d1a321b%3A0x3e59b3d20299b7f4!2sInstituto%20de%20Formaci%C3%B3n%20Profesional%20de%20Nebrija%20-%20Edificio%20Juan%20XXIII!5e0!3m2!1ses!2ses!4v1790503300628!5m2!1ses!2ses"
+                            title="Mapa de ubicación de Nola Academy" 
+                            width="600" 
+                            height="450" 
+                            style="border: 3px;;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                    </div>
+                    <div class="datos">
+                        <h3>Nola Academy</h3>
+                        <address>P.º de Juan XXIII, 3, Moncloa - Aravaca, 28040 Madrid</address>
+                        <p>Teléfono: <a href="tel:+34910000000">910 00 00 00</a></p>
+                        <p>Email: <a href="mailto:info@nolaacademy.example">info@nolaacademy.example</a></p>
+                        <p>Horario: lunes a viernes, de 9:00 a 18:00</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contenedor" id="contacto">
+                <h2>Contacto</h2>
+
+                <form id="formulario" class="formulario" novalidate>
+                    <div class="campo">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" autocomplete="name">
+                        <small class="error" id="error-nombre"></small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" autocomplete="email">
+                        <small class="error" id="error-email"></small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+                        <small class="error" id="error-mensaje"></small>
+                    </div>
+
+                    <button type="submit" class="enviar">Enviar mensaje</button>
+                    <p class="exito" id="exito" role="status"></p>
+                    <p id="estado"></p>
+                </form>
+            </section>
+           
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nola Academy. Todos los derechos reservados. <span style="font-style: italic;"> Rocio García Bravo</span></p>
+        
+        <a href="#inicio">
+                <img 
+                    src="img/logo_nola-academy.png" 
+                    alt="Logo de Nola Academy"
+                    height="30"
+                >
+            </a>
+            
+    </footer>
+
+        <!-- Ventana de bienvenida -->
+    <div id="bienvenida" class="modal">
+        <div class="modal-caja">
+            <h3>¡Bienvenida a Nola Academy!</h3>
+            <p>Explora la información del certificado IFCD0110.</p>
+        </div>
+    </div>
+    
+    <!-- Modal de gracias -->
+    <div id="modal" class="modal">
+        <div class="modal-caja">
+            <h3>Mensaje enviado</h3>
+            <p id="modalMensaje"></p>
+            <button id="modalAceptar" class="enviar">Aceptar</button>
+        </div>
+    </div>
+
+
+    <script src="eventos_rocio_garcia.js"></script>
+</body>
+</html>
